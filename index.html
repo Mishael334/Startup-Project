@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StartupKit Corporate Pro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container nav-flex">
+    <h2 class="logo">StartupKit</h2>
+
+    <nav id="navMenu">
+      <a href="#home">Home</a>
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <button class="btn">Get Started</button>
+    </nav>
+
+    <div class="menu-toggle" onclick="toggleMenu()">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section id="home" class="hero">
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <h1 class="hero-title">Launch Your Corporate Startup</h1>
+      <p class="hero-subtitle">Elegant, modern, and fully responsive landing page designed for maximum conversions.</p>
+      <div class="hero-buttons">
+        <button class="btn">Start Free Trial</button>
+        <button class="btn-outline">Live Demo</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="features" class="section">
+  <div class="container">
+    <h2 class="section-title">Our Features</h2>
+    <div class="grid-3">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475">
+        <h3>Fast Performance</h3>
+        <p>Optimized for speed and efficiency to make your website ultra responsive.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3">
+        <h3>Secure & Reliable</h3>
+        <p>Top-notch security and reliability for corporate-grade businesses.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71">
+        <h3>Analytics Dashboard</h3>
+        <p>Powerful analytics to monitor traffic and customer behavior in real-time.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing" class="section">
+  <div class="container">
+    <h2 class="section-title">Pricing Plans</h2>
+    <div class="toggle">
+      <span>Monthly</span>
+      <input type="checkbox" id="priceToggle" onchange="togglePricing()">
+      <span>Yearly</span>
+    </div>
+
+    <div class="grid-3">
+      <div class="pricing-card">
+        <h3>Starter</h3>
+        <p class="price" id="starter">$19</p>
+        <button class="btn">Choose Plan</button>
+      </div>
+
+      <div class="pricing-card highlight">
+        <h3>Pro</h3>
+        <p class="price" id="pro">$49</p>
+        <button class="btn">Choose Plan</button>
+      </div>
+
+      <div class="pricing-card">
+        <h3>Enterprise</h3>
+        <p class="price" id="enterprise">$99</p>
+        <button class="btn">Choose Plan</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="section">
+  <div class="container">
+    <h2 class="section-title">Frequently Asked Questions</h2>
+
+    <div class="faq-item" onclick="toggleFAQ(this)">
+      <h4>Is this template fully editable?</h4>
+      <p>Yes, all sections are easy to customize and fully responsive.</p>
+    </div>
+
+    <div class="faq-item" onclick="toggleFAQ(this)">
+      <h4>Is it optimized for corporate use?</h4>
+      <p>Absolutely, this template is designed for professional businesses and startups.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <p>© 2026 StartupKit. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
